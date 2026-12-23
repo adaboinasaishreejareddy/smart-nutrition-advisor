@@ -1,0 +1,13 @@
+food,type,serving,calories_kcal,protein_g,carbs_g,fat_g,allergens
+Apple,Vegan,1 medium,95,0.5,25,0.3,
+Banana,Vegan,1 medium,105,1.3,27,0.4,
+Oats,Vegan,40 g dry,150,5,27,3,
+Cooked rice,Vegan,1 cup cooked,205,4.3,45,0.4,
+Cooked dal,Vegan,1 cup cooked,180,12,30,2,
+Idli,Vegan,2 pieces,130,4,26,1,
+Paneer,Vegetarian,100 g,265,18,3,20,milk
+Boiled egg,Non-vegetarian,1 large,78,6.3,0.6,5.3,egg
+Fish curry,Non-vegetarian,1 serving,220,22,8,11,fish
+Roasted chana,Vegan,30 g,120,6,18,2,
+Curd,Vegetarian,100 g,98,3.5,4.7,3.3,milk
+Chickpeas,Vegan,1 cup cooked,269,14.5,45,4.2,
